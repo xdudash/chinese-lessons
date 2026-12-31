@@ -1,0 +1,24 @@
+{
+  "language": "zh",
+  "onLanguage": "по-китайски",
+  "translations": [
+    "id",
+    "vi",
+    "fil",
+    "th",
+    "en"
+  ],
+  "specialLetters": "иероглифы",
+  "foreignLetters": "[ぁ-んァ-ヶ가-힣们这说为会时书车见国问对开关长门东马鸟学么还吗个来现发过点机号买卖请谢钱医]",
+  "foreignWords": [],
+  "script": "cjk",
+  "noSpaces": true,
+  "typedFrom": "A2",
+  "spell": {
+    "target": null,
+    "ui": {
+      "vi": "vi",
+      "en": "en-gb"
+    }
+  }
+}
